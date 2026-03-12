@@ -1,5 +1,6 @@
 {
   "name": "my-react-app",
+  "homepage": "https://Gospel-Columbus.github.io/React-Age-Calculator-App",
   "private": true,
   "version": "0.0.0",
   "type": "module",
